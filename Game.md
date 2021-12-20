@@ -20,3 +20,4 @@ NPC'S
 # Game Mechanics
 - De speler kan lopen door <kbd>&larr;</kbd> en <kbd>&rarr;</kbd> in te klikken.
 - De speler kan springen door <kbd>&uarr;</kbd> in te klikken.
+- De speler kan interacteren met objecten door op <kbd>e</kbd>.
