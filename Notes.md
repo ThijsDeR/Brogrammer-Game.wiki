@@ -4,12 +4,10 @@ Tijdens het bezoek hebben we ons paper-prototype voorgesteld aan de kinderen. Hi
 <br>
 
 De gekregen feedback van de basisschool kinderen betreft:
-- Elk speelbaar Charcter heeft iets waar ze goed en slecht in zijn (Strenghts & Weaknesses)
-- Characters switchen kan leiden tot nieuwe problemen (minigames)
 - De Characters krijgen moeilijkere problemen 
 - De hub uitbreiden (Amusement details in de hub)
 - Unlockable Items / Abilities voor een meer user friendly gameplay.
-- In-game violence (Guns & Weapons)
+- Character shiet projectiles af
 
 <br>
 
