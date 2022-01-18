@@ -25,4 +25,11 @@ De gekregen feedback van de basisschool kinderen betreft:
 <br>
 <br>
 
-# Basisschool bezoek #2
+# Basisschool bezoek #2 (Online)
+De game is gepresenteerd aan 3 groepen van de basisschool. De gekregen feedback hierop was:
+
+Groep 3 begreep de gestelde vragen, maar hadden soms moeite met het beantwoorden van deze vragen. Daarintegen vonden ze het wel een leuk spel.
+
+Groep 2 begreep de gestelde vragen en konden deze redelijk gemakkelijk beantwoorden. Ze vonden het een leuk spel, maar vonden de movement keys nogal onhandig geplaatst (WASD) en stelde voor dit op de pijltjes toetsen te doen.
+
+Groep 1 snapte de gestelde vragen, maar vonden de game nogal leeg en stelde daarom voor om meer characters toe te voegen aan de "Grot Plotter" minigame. Ook vonden ze de lobby een beetje leeg
