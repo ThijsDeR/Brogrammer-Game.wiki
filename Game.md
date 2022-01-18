@@ -19,6 +19,6 @@ NPC'S
 - Ann Droid
 
 # Game Mechanics
-- De speler kan lopen door <kbd>&larr;</kbd> en <kbd>&rarr;</kbd> in te klikken.
-- De speler kan springen door <kbd>&uarr;</kbd> in te klikken.
+- De speler kan lopen door <kbd>W</kbd>, <kbd>A</kbd>, <kbd>S</kbd> en <kbd>D</kbd> in te klikken. (Alternatief <kbd>&larr;</kbd>, <kbd>&rarr;</kbd>, <kbd>&uarr;</kbd> en <kbd>&darr;</kbd>)
+- De speler kan springen door <kbd>space</kbd> in te klikken.
 - De speler kan interacteren met objecten door op <kbd>e</kbd> te klikken.
