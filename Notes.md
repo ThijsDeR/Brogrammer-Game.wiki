@@ -39,4 +39,4 @@ Familie Thijs:
 Familie Pieter:
 Familie Kevin:
 Familie Kevin:
-Familie Jochem:
+Familie Jochem: De kleuren die in de game gebruikt worden zijn wel erg donker, waardoor het er een beetje saai uit ziet, ook zijn de controls niet heel duidelijk dus zou ik die veranderen. En als laats zou ik je hoofdpersoon iets meer laten opvallen, want hij valt weg in de achtergrond.
