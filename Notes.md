@@ -39,4 +39,4 @@ Familie Thijs: De controls zijn niet heel handig op WASD, dus die zou ik verande
 
 Familie Kevin: De controls zijn niet heel duidelijk.
 
-Familie Jochem: De kleuren die in de game gebruikt worden zijn wel erg donker, waardoor het er een beetje saai uit ziet, ook zijn de controls niet heel duidelijk dus zou ik die veranderen. En als laatst zou ik je hoofdpersoon iets meer laten opvallen, want hij valt weg in de achtergrond.
+de familie van Jochem zei dat de kleuren die in de game gebruikt worden wel erg donker zijn, waardoor het er een beetje saai uit ziet. Ook vonden zij de controls niet heel duidelijk dus zeiden we dat we die het beste konden veranderen. En als laatst gaven ze de tip om ons hoofdpersoon iets meer te laten opvallen, want hij valt weg in de achtergrond.
