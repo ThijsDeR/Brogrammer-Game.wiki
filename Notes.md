@@ -35,8 +35,8 @@ Groep 2 begreep de gestelde vragen en konden deze redelijk gemakkelijk beantwoor
 Groep 1 snapte de gestelde vragen, maar vonden de game nogal leeg en stelde daarom voor om meer characters toe te voegen aan de "Grot Plotter" minigame. Ook vonden ze de lobby een beetje leeg
 
 # Feedback familie en vrienden
-Familie Thijs: De controls zijn niet heel handig op WASD, dus die zou ik veranderen naar de pijltjestoetsen.
+De familie van Thijs zei dat de controls niet handig zijn op WASD, want dat begrijpen de meeste kinderen nog niet, dus gaven ze de tip om die controls de veranderen naar de pijltjestoetsen.
 
-Familie Kevin: De controls zijn niet heel duidelijk.
+De familie van Kevin gaf aan dat de controls niet duidelijk waren.
 
-de familie van Jochem zei dat de kleuren die in de game gebruikt worden wel erg donker zijn, waardoor het er een beetje saai uit ziet. Ook vonden zij de controls niet heel duidelijk dus zeiden we dat we die het beste konden veranderen. En als laatst gaven ze de tip om ons hoofdpersoon iets meer te laten opvallen, want hij valt weg in de achtergrond.
+De familie van Jochem zei dat de kleuren die in de game gebruikt worden wel erg donker zijn, waardoor het er een beetje saai uit ziet. Ook vonden zij de controls niet heel duidelijk dus zeiden we dat we die het beste konden veranderen. En als laatst gaven ze de tip om ons hoofdpersoon iets meer te laten opvallen, want hij valt weg in de achtergrond.
