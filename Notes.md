@@ -35,3 +35,8 @@ Groep 2 begreep de gestelde vragen en konden deze redelijk gemakkelijk beantwoor
 Groep 1 snapte de gestelde vragen, maar vonden de game nogal leeg en stelde daarom voor om meer characters toe te voegen aan de "Grot Plotter" minigame. Ook vonden ze de lobby een beetje leeg
 
 # Feedback familie en vrienden
+Familie Thijs:
+Familie Pieter:
+Familie Kevin:
+Familie Kevin:
+Familie Jochem:
