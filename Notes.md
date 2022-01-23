@@ -36,7 +36,11 @@ Groep 1 snapte de gestelde vragen, maar vonden de game nogal leeg en stelde daar
 
 # Feedback familie en vrienden
 Familie Thijs:
+
 Familie Pieter:
+
 Familie Kevin:
+
 Familie Kevin:
+
 Familie Jochem: De kleuren die in de game gebruikt worden zijn wel erg donker, waardoor het er een beetje saai uit ziet, ook zijn de controls niet heel duidelijk dus zou ik die veranderen. En als laats zou ik je hoofdpersoon iets meer laten opvallen, want hij valt weg in de achtergrond.
