@@ -25,6 +25,9 @@
 
 # Temple Run
 
+## Achtergrond
+![Achtergrond](https://cdn.discordapp.com/attachments/922829676534198303/935092063979057172/cave_pixelart_background.png)
+
 ## Hacker
 ![Hacker](https://cdn.discordapp.com/attachments/922829676534198303/935091469117702214/Hacker.png)
 
@@ -40,3 +43,24 @@
 ## Block
 ![Block](https://cdn.discordapp.com/attachments/922829676534198303/935091493713084466/block.png)
 
+# PokeTale
+
+## Achtergrond
+![Achtergrond](https://cdn.discordapp.com/attachments/922829676534198303/935092063979057172/cave_pixelart_background.png)
+
+## TextBox
+![TextBox](https://cdn.discordapp.com/attachments/922829676534198303/935092271030865950/PokeBox.png)
+
+## Enemy
+![Enemy](https://cdn.discordapp.com/attachments/922829676534198303/935092271215419432/PokeEnemy.png)
+
+# EindBaas
+
+## Achtergrond
+![Achtergrond](https://cdn.discordapp.com/attachments/922829676534198303/935092740398649344/boss-fight-background.jpg)
+
+## Virus
+![Virus](https://cdn.discordapp.com/attachments/922829676534198303/935092740616781844/virus1.png)
+
+## Water pistool
+![Water pistool](https://cdn.discordapp.com/attachments/922829676534198303/935092741128462398/water_gun.png)
